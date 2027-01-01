@@ -34,7 +34,7 @@
     "@vitejs/plugin-react": "^6.3.0",
     "jsdom": "^31.0.1",
     "oxlint": "^1.95.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.4",
     "typescript": "^7.0.2",
